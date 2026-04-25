@@ -11,6 +11,26 @@ I built this for my mom. She struggles with most shopping list apps —
 tiny buttons, cluttered interfaces, ads everywhere, and apps that
 collect data they don't need. So I made one that does the opposite.
 
+## Screenshots
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="screenshots/01-main-screen.jpeg" width="200" alt="Main screen showing the user's shopping lists"><br><sub>Main screen</sub></td>
+    <td align="center"><img src="screenshots/02-create-list.jpeg" width="200" alt="Creating a new shopping list"><br><sub>Create list</sub></td>
+    <td align="center"><img src="screenshots/03-view-list.jpeg" width="200" alt="Viewing a shopping list with its items"><br><sub>View list</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/04-edit-list.jpeg" width="200" alt="Editing items in an existing list"><br><sub>Edit list</sub></td>
+    <td align="center"><img src="screenshots/05-buy-mode.jpeg" width="200" alt="Buy mode while shopping"><br><sub>Buy mode</sub></td>
+    <td align="center"><img src="screenshots/06-buy-mode.jpeg" width="200" alt="Buy mode tracking real prices"><br><sub>Buy mode (prices)</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/07-help.jpeg" width="200" alt="In-app help and instructions"><br><sub>Help</sub></td>
+    <td align="center"><img src="screenshots/08-history.jpeg" width="200" alt="Purchase history with totals"><br><sub>Purchase history</sub></td>
+    <td align="center"><img src="screenshots/09-network.jpeg" width="200" alt="Sharing a list via messaging apps"><br><sub>Share list</sub></td>
+  </tr>
+</table>
+
 ## Features
 
 - **Create and manage shopping lists** with quantities and prices
