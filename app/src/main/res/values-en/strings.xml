@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Shoplist</string>
+    <string name="back">Back</string>
+    <string name="total">Total: %1$.2f%2$s</string>
+    <string name="confirm_purchase">Complete Purchase</string>
+    <string name="create_list">Create List</string>
+    <string name="list_name">List Name</string>
+    <string name="product">Product</string>
+    <string name="quantity">Quantity</string>
+    <string name="price">Price</string>
+    <string name="add_product">Add Product</string>
+    <string name="products">Products:</string>
+    <string name="delete">Delete</string>
+    <string name="date">Date: %s</string>
+    <string name="desc_buy">Make Purchase</string>
+    <string name="desc_lists">View Lists</string>
+    <string name="desc_instructions">Instructions</string>
+    <string name="desc_history">History</string>
+    <string name="desc_network">Network</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="new_list_name">New List Name</string>
+    <string name="share">Share</string>
+    <string name="delete_list">Delete List</string>
+    <string name="create_new_list">Create New List</string>
+    <string name="edit">Edit</string>
+    <string name="instruction_purchase">
+        Select a list and start the purchase. You can modify the price or quantity if there are changes.
+        If you check the checkbox, a record of the purchase will be saved.
+        Also, marked products will be positioned first.
+    </string>
+    <string name="instruction_lists">
+        Here you can see all the created lists. You have the option to create new lists, modify or delete existing ones.
+        The price is optional.
+    </string>
+    <string name="instruction_registered_lists">
+        Here you can find the lists created from the purchase selection checkbox, with all necessary data,
+        such as products, date, and total price.
+    </string>
+    <string name="instruction_send_list">
+        If we cannot make the purchase and need help, from here we can send a specific list.
+    </string>
+    <string name="instruction_default_quantity">
+        * If you do not enter a quantity, it will default to 1.
+    </string>
+    <string name="image_background_description">Background image</string>
+    <string name="instruction_feedback">
+        Do you like the app but think it can be improved?&#10;Your feedback is very valuable. You can send me your comments by tapping the email icon below.
+    </string>
+    <string name="choose_email_app">Choose an email app</string>
+    <string name="no_email_apps">No email apps installed</string>
+    <string name="send_feedback_email_description">Send feedback by email</string>
+    <string name="no_lists_created_yet">No lists created yet.</string>
+    <string name="share_list_title">Share list</string>
+    <string name="cancel">Cancel</string>
+    <string name="no_lists_to_share">No lists to share</string>
+    <string name="list_not_found">List not found</string>
+    <string name="list_name_empty">Name cannot be empty</string>
+    <string name="list_name_duplicate">This name is already in use</string>
+    <string name="creating_list">Creating…</string>
+    <string name="saving_changes">Saving…</string>
+    <string name="share_error">Could not share list</string>
+
+</resources>

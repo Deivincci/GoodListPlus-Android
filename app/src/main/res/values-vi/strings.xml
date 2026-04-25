@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Shoplist</string>
+    <string name="back">Quay lại</string>
+    <string name="total">Tổng: %1$.2f%2$s</string>
+    <string name="confirm_purchase">Hoàn tất mua hàng</string>
+    <string name="create_list">Tạo danh sách</string>
+    <string name="list_name">Tên danh sách</string>
+    <string name="product">Sản phẩm</string>
+    <string name="quantity">Số lượng</string>
+    <string name="price">Giá</string>
+    <string name="add_product">Thêm sản phẩm</string>
+    <string name="products">Sản phẩm:</string>
+    <string name="delete">Xóa</string>
+    <string name="date">Ngày: %s</string>
+    <string name="desc_buy">Mua hàng</string>
+    <string name="desc_lists">Xem danh sách</string>
+    <string name="desc_instructions">Hướng dẫn</string>
+    <string name="desc_history">Lịch sử</string>
+    <string name="desc_network">Mạng</string>
+    <string name="save_changes">Lưu thay đổi</string>
+    <string name="new_list_name">Tên danh sách mới</string>
+    <string name="share">Chia sẻ</string>
+    <string name="delete_list">Xóa danh sách</string>
+    <string name="create_new_list">Tạo danh sách mới</string>
+    <string name="edit">Chỉnh sửa</string>
+    <string name="instruction_purchase">
+        Chọn một danh sách và bắt đầu mua hàng. Bạn có thể thay đổi giá hoặc số lượng nếu có thay đổi.
+        Nếu bạn đánh dấu hộp chọn, sau khi mua hàng sẽ lưu lại một bản ghi.
+        Ngoài ra, các sản phẩm được đánh dấu sẽ được đặt lên đầu.
+    </string>
+    <string name="instruction_lists">
+        Ở đây bạn có thể xem tất cả các danh sách đã tạo. Bạn có thể tạo danh sách mới, sửa đổi hoặc xóa các danh sách hiện có.
+        Giá là tùy chọn.
+    </string>
+    <string name="instruction_registered_lists">
+        Ở đây bạn có thể tìm thấy các danh sách được tạo từ hộp chọn mua hàng, với tất cả các thông tin cần thiết,
+        như sản phẩm, ngày và tổng giá.
+    </string>
+    <string name="instruction_send_list">
+        Nếu chúng ta không thể hoàn tất việc mua hàng và cần giúp đỡ, bạn có thể gửi một danh sách cụ thể từ đây.
+    </string>
+    <string name="instruction_default_quantity">
+        * Nếu bạn không nhập số lượng, nó sẽ được đặt mặc định là 1.
+    </string>
+    <string name="image_background_description">Hình nền</string>
+    <string name="instruction_feedback">
+        Bạn thích ứng dụng nhưng nghĩ rằng nó có thể cải thiện?&#10;Ý kiến của bạn rất quý giá. Bạn có thể gửi phản hồi bằng cách chạm vào biểu tượng thư bên dưới.
+    </string>
+    <string name="choose_email_app">Chọn ứng dụng email</string>
+    <string name="no_email_apps">Không có ứng dụng email được cài đặt</string>
+    <string name="send_feedback_email_description">Gửi phản hồi qua email</string>
+    <string name="no_lists_created_yet">Chưa tạo danh sách nào.</string>
+    <string name="share_list_title">Chia sẻ danh sách</string>
+    <string name="cancel">Hủy</string>
+    <string name="no_lists_to_share">Không có danh sách để chia sẻ</string>
+    <string name="list_not_found">Không tìm thấy danh sách</string>
+    <string name="list_name_empty">Tên không được để trống</string>
+    <string name="list_name_duplicate">Tên này đã được sử dụng</string>
+    <string name="creating_list">Đang tạo…</string>
+    <string name="saving_changes">Đang lưu…</string>
+    <string name="share_error">Không thể chia sẻ danh sách</string>
+
+</resources>

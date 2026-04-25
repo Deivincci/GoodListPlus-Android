@@ -1,0 +1,10 @@
+<!-- res/xml/file_paths.xml -->
+<!-- IMPORTANTE: el flujo de compartir usa context.cacheDir (Android lo limpia
+     solo cuando hay poco espacio). Sin <cache-path>, FileProvider.getUriForFile()
+     lanza IllegalArgumentException("Failed to find configured root that contains
+     <path>") y la app crashea al pulsar "Compartir".
+     <files-path> se mantiene por compatibilidad con código existente / históricos. -->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="shared" path="." />
+    <cache-path name="cache" path="." />
+</paths>

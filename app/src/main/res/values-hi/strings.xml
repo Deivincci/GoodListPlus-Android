@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Shoplist</string>
+    <string name="back">पीछे जाएं</string>
+    <string name="total">कुल: %1$.2f%2$s</string>
+    <string name="confirm_purchase">खरीदारी समाप्त करें</string>
+    <string name="create_list">सूची बनाएँ</string>
+    <string name="list_name">सूची का नाम</string>
+    <string name="product">उत्पाद</string>
+    <string name="quantity">मात्रा</string>
+    <string name="price">कीमत</string>
+    <string name="add_product">उत्पाद जोड़ें</string>
+    <string name="products">उत्पाद:</string>
+    <string name="delete">हटाएं</string>
+    <string name="date">तारीख: %s</string>
+    <string name="desc_buy">खरीदारी करें</string>
+    <string name="desc_lists">सूचियाँ देखें</string>
+    <string name="desc_instructions">निर्देश</string>
+    <string name="desc_history">इतिहास</string>
+    <string name="desc_network">नेटवर्क</string>
+    <string name="save_changes">परिवर्तन सहेजें</string>
+    <string name="new_list_name">नई सूची का नाम</string>
+    <string name="share">साझा करें</string>
+    <string name="delete_list">सूची हटाएं</string>
+    <string name="create_new_list">नई सूची बनाएं</string>
+    <string name="edit">संपादित करें</string>
+    <string name="instruction_purchase">
+        एक सूची चुनें और खरीदारी शुरू करें। यदि कोई बदलाव हो, तो आप कीमत या मात्रा संशोधित कर सकते हैं।
+        यदि आप चयन बॉक्स को चिह्नित करते हैं, तो खरीदारी समाप्त होने पर उसका रिकॉर्ड सहेजा जाएगा।
+        साथ ही, चिह्नित उत्पाद पहले स्थान पर रखे जाएंगे।
+    </string>
+    <string name="instruction_lists">
+        यहाँ आप सभी बनाई गई सूचियाँ देख सकते हैं। आप नई सूचियाँ बना सकते हैं, मौजूदा सूचियों को संशोधित या हटाया जा सकता है।
+        कीमत वैकल्पिक है।
+    </string>
+    <string name="instruction_registered_lists">
+        यहाँ आप चयन बॉक्स से बनाई गई सूचियाँ पा सकते हैं, जिनमें आवश्यक सभी विवरण होते हैं,
+        जैसे उत्पाद, तारीख और कुल कीमत।
+    </string>
+    <string name="instruction_send_list">
+        यदि हम खरीदारी नहीं कर पाते हैं और सहायता चाहिए, तो यहाँ से हम एक विशिष्ट सूची भेज सकते हैं।
+    </string>
+    <string name="instruction_default_quantity">
+        * यदि आप मात्रा दर्ज नहीं करते हैं, तो डिफ़ॉल्ट रूप से 1 सेट किया जाएगा।
+    </string>
+    <string name="image_background_description">पृष्ठभूमि छवि</string>
+    <string name="instruction_feedback">
+        क्या आपको यह ऐप पसंद है लेकिन आप सोचते हैं कि इसे बेहतर बनाया जा सकता है?&#10;आपकी राय हमारे लिए बहुत महत्वपूर्ण है। नीचे दिए गए मेल आइकन को छूकर आप अपनी प्रतिक्रिया भेज सकते हैं।
+    </string>
+    <string name="choose_email_app">एक ईमेल ऐप चुनें</string>
+    <string name="no_email_apps">कोई ईमेल ऐप इंस्टॉल नहीं है</string>
+    <string name="send_feedback_email_description">ईमेल द्वारा प्रतिक्रिया भेजें</string>
+    <string name="no_lists_created_yet">अभी तक कोई सूची नहीं बनाई गई है।</string>
+    <string name="share_list_title">सूची साझा करें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="no_lists_to_share">साझा करने के लिए कोई सूची नहीं है</string>
+    <string name="list_not_found">सूची नहीं मिली</string>
+    <string name="list_name_empty">नाम खाली नहीं हो सकता</string>
+    <string name="list_name_duplicate">यह नाम पहले से उपयोग में है</string>
+    <string name="creating_list">बनाया जा रहा है…</string>
+    <string name="saving_changes">सहेजा जा रहा है…</string>
+    <string name="share_error">सूची साझा नहीं की जा सकी</string>
+
+</resources>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:enableOnBackInvokedCallback="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/shoplist"
+        android:label="goodlistplus"
+        android:roundIcon="@mipmap/shoplist"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GoodListPlus"
+        tools:targetApi="31">
+
+        <!-- ID de AdMob: inyectado por buildType vía manifestPlaceholders.
+             debug   → ID de prueba (sample) de Google
+             release → ID real de producción
+             Ver app/build.gradle.kts bloque buildTypes. -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="${admobAppId}" />
+
+        <!-- Activity principal -->
+        <!-- screenOrientation="portrait": el público objetivo (gente mayor) no usa
+             landscape intencionadamente y el layout (banner AdMob inferior + iconos
+             de navegación) no se reorganiza bien en horizontal. Bloquear elimina
+             toda una categoría de bugs de responsive. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="goodlistplus"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.GoodListPlus">
+
+            <!-- Launcher -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- Para abrir archivos JSON compartidos -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:mimeType="application/json" />
+            </intent-filter>
+        </activity>
+
+        <!-- Configuración de FileProvider -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

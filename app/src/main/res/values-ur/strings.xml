@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Shoplist</string>
+    <string name="back">پیچھے جائیں</string>
+    <string name="total">کل: %1$.2f%2$s</string>
+    <string name="confirm_purchase">خریداری مکمل کریں</string>
+    <string name="create_list">لسٹ بنائیں</string>
+    <string name="list_name">لسٹ کا نام</string>
+    <string name="product">پروڈکٹ</string>
+    <string name="quantity">مقدار</string>
+    <string name="price">قیمت</string>
+    <string name="add_product">پروڈکٹ شامل کریں</string>
+    <string name="products">پروڈکٹس:</string>
+    <string name="delete">حذف کریں</string>
+    <string name="date">تاریخ: %s</string>
+    <string name="desc_buy">خریداری کریں</string>
+    <string name="desc_lists">لسٹ دیکھیں</string>
+    <string name="desc_instructions">ہدایت</string>
+    <string name="desc_history">تاریخچہ</string>
+    <string name="desc_network">نیٹ ورک</string>
+    <string name="save_changes">تبدیلیاں محفوظ کریں</string>
+    <string name="new_list_name">لسٹ کا نیا نام</string>
+    <string name="share">شیئر کریں</string>
+    <string name="delete_list">لسٹ حذف کریں</string>
+    <string name="create_new_list">نئی لسٹ بنائیں</string>
+    <string name="edit">ترمیم کریں</string>
+    <string name="instruction_purchase">
+        ایک لسٹ منتخب کریں اور خریداری شروع کریں۔ اگر کوئی تبدیلی ہو تو آپ قیمت یا مقدار میں ترمیم کر سکتے ہیں۔
+        اگر آپ چیک باکس کو نشان زد کریں گے تو خریداری مکمل ہونے پر اس کا ریکارڈ محفوظ ہو جائے گا۔
+        اس کے علاوہ، نشان زد کردہ مصنوعات پہلے نمبر پر رکھی جائیں گی۔
+    </string>
+    <string name="instruction_lists">
+        یہاں آپ تمام بنائی گئی لسٹیں دیکھ سکتے ہیں۔ آپ نئی لسٹیں بنا سکتے ہیں، موجودہ لسٹوں میں ترمیم یا حذف کر سکتے ہیں۔
+        قیمت لازمی نہیں ہے۔
+    </string>
+    <string name="instruction_registered_lists">
+        یہاں وہ لسٹیں ملیں گی جو خریداری کے چیک باکس سے بنائی گئی ہیں، تمام ضروری معلومات کے ساتھ،
+        جیسے مصنوعات، تاریخ اور کل قیمت۔
+    </string>
+    <string name="instruction_send_list">
+        اگر ہم خریداری مکمل نہیں کر سکتے اور مدد کی ضرورت ہو، تو یہاں سے مخصوص لسٹ بھیجی جا سکتی ہے۔
+    </string>
+    <string name="instruction_default_quantity">
+        * اگر آپ مقدار داخل نہیں کرتے تو یہ خود بخود 1 مقرر ہو جائے گی۔
+    </string>
+    <string name="image_background_description">پس منظر کی تصویر</string>
+    <string name="instruction_feedback">
+        کیا آپ کو یہ ایپ پسند ہے لیکن آپ سمجھتے ہیں کہ اسے بہتر بنایا جا سکتا ہے؟&#10;آپ کی رائے بہت قیمتی ہے۔ آپ نیچے دیے گئے میل آئیکن پر کلک کرکے اپنے تبصرے بھیج سکتے ہیں۔
+    </string>
+    <string name="choose_email_app">ای میل ایپ منتخب کریں</string>
+    <string name="no_email_apps">کوئی ای میل ایپ انسٹال نہیں ہے</string>
+    <string name="send_feedback_email_description">ای میل کے ذریعے فیڈ بیک بھیجیں</string>
+    <string name="no_lists_created_yet">ابھی تک کوئی فہرست نہیں بنائی گئی۔</string>
+    <string name="share_list_title">فہرست شیئر کریں</string>
+    <string name="cancel">منسوخ کریں</string>
+    <string name="no_lists_to_share">شیئر کرنے کے لیے کوئی فہرست نہیں</string>
+    <string name="list_not_found">فہرست نہیں ملی</string>
+    <string name="list_name_empty">نام خالی نہیں ہو سکتا</string>
+    <string name="list_name_duplicate">یہ نام پہلے ہی استعمال میں ہے</string>
+    <string name="creating_list">بنایا جا رہا ہے…</string>
+    <string name="saving_changes">محفوظ کیا جا رہا ہے…</string>
+    <string name="share_error">فہرست شیئر نہیں کی جا سکی</string>
+
+</resources>

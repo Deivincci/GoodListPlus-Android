@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">Shoplist</string>
+    <string name="back">戻る</string>
+    <string name="total">合計: %1$.2f%2$s</string>
+    <string name="confirm_purchase">購入を完了する</string>
+    <string name="create_list">リストを作成</string>
+    <string name="list_name">リスト名</string>
+    <string name="product">商品</string>
+    <string name="quantity">数量</string>
+    <string name="price">価格</string>
+    <string name="add_product">商品を追加</string>
+    <string name="products">商品:</string>
+    <string name="delete">削除</string>
+    <string name="date">日付: %s</string>
+    <string name="desc_buy">購入する</string>
+    <string name="desc_lists">リストを見る</string>
+    <string name="desc_instructions">説明</string>
+    <string name="desc_history">履歴</string>
+    <string name="desc_network">ネットワーク</string>
+    <string name="save_changes">変更を保存</string>
+    <string name="new_list_name">新しいリスト名</string>
+    <string name="share">共有する</string>
+    <string name="delete_list">リストを削除</string>
+    <string name="create_new_list">新しいリストを作成</string>
+    <string name="edit">編集</string>
+    <string name="instruction_purchase">
+        リストを選択して購入を始めてください。変更がある場合は、価格や数量を変更できます。
+        チェックボックスをオンにすると、購入完了時に記録が保存されます。
+        また、チェックされた商品はリストの先頭に移動します。
+    </string>
+    <string name="instruction_lists">
+        ここでは、作成したすべてのリストを見ることができます。新しいリストの作成や既存リストの編集・削除が可能です。
+        価格は任意です。
+    </string>
+    <string name="instruction_registered_lists">
+        チェックボックスから作成されたリストをここで見ることができます。必要なデータ、商品、日付、合計金額が含まれます。
+    </string>
+    <string name="instruction_send_list">
+        購入できない場合や助けが必要な場合は、ここから特定のリストを送信できます。
+    </string>
+    <string name="instruction_default_quantity">
+        * 数量を入力しない場合は、デフォルトで1が設定されます。
+    </string>
+    <string name="image_background_description">背景画像</string>
+    <string name="instruction_feedback">
+        アプリは気に入りましたか？改善の提案があれば教えてください。下のメールアイコンからコメントを送信できます。
+    </string>
+    <string name="choose_email_app">メールアプリを選択してください</string>
+    <string name="no_email_apps">メールアプリがインストールされていません</string>
+    <string name="send_feedback_email_description">メールでフィードバックを送信</string>
+    <string name="no_lists_created_yet">まだリストが作成されていません。</string>
+    <string name="share_list_title">リストを共有</string>
+    <string name="cancel">キャンセル</string>
+    <string name="no_lists_to_share">共有するリストがありません</string>
+    <string name="list_not_found">リストが見つかりません</string>
+    <string name="list_name_empty">名前を空にすることはできません</string>
+    <string name="list_name_duplicate">この名前はすでに使用されています</string>
+    <string name="creating_list">作成中…</string>
+    <string name="saving_changes">保存中…</string>
+    <string name="share_error">リストを共有できませんでした</string>
+
+</resources>

@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Shoplist</string>
+    <string name="back">Kembali</string>
+    <string name="total">Total: %1$.2f%2$s</string>
+    <string name="confirm_purchase">Selesaikan Pembelian</string>
+    <string name="create_list">Buat Daftar</string>
+    <string name="list_name">Nama Daftar</string>
+    <string name="product">Produk</string>
+    <string name="quantity">Jumlah</string>
+    <string name="price">Harga</string>
+    <string name="add_product">Tambah Produk</string>
+    <string name="products">Produk:</string>
+    <string name="delete">Hapus</string>
+    <string name="date">Tanggal: %s</string>
+    <string name="desc_buy">Lakukan Pembelian</string>
+    <string name="desc_lists">Lihat Daftar</string>
+    <string name="desc_instructions">Instruksi</string>
+    <string name="desc_history">Riwayat</string>
+    <string name="desc_network">Jaringan</string>
+    <string name="save_changes">Simpan Perubahan</string>
+    <string name="new_list_name">Nama Daftar Baru</string>
+    <string name="share">Bagikan</string>
+    <string name="delete_list">Hapus daftar</string>
+    <string name="create_new_list">Buat daftar baru</string>
+    <string name="edit">Ubah</string>
+    <string name="instruction_purchase">
+        Pilih daftar dan mulai pembelian. Kamu dapat mengubah harga atau jumlah jika ada perubahan.
+        Jika kamu mencentang kotak pilihan, setelah pembelian selesai, rekamannya akan disimpan.
+        Selain itu, produk yang dicentang akan ditempatkan di urutan pertama.
+    </string>
+    <string name="instruction_lists">
+        Di sini kamu dapat melihat semua daftar yang dibuat. Kamu dapat membuat daftar baru, mengubah, atau menghapus yang sudah ada.
+        Harga bersifat opsional.
+    </string>
+    <string name="instruction_registered_lists">
+        Di sini kamu dapat menemukan daftar yang dibuat dari kotak pilihan pembelian, lengkap dengan semua data yang diperlukan,
+        seperti produk, tanggal, dan total harga.
+    </string>
+    <string name="instruction_send_list">
+        Jika kita tidak bisa melakukan pembelian dan butuh bantuan, dari sini kita bisa mengirim daftar tertentu.
+    </string>
+    <string name="instruction_default_quantity">
+        * Jika kamu tidak memasukkan jumlah, maka akan otomatis diatur menjadi 1.
+    </string>
+    <string name="image_background_description">Gambar latar belakang</string>
+    <string name="instruction_feedback">
+        Apakah kamu suka aplikasi ini tapi merasa bisa lebih baik?&#10;Pendapatmu sangat berharga. Kamu bisa mengirimkan komentar dengan mengetuk ikon email di bawah ini.
+    </string>
+    <string name="choose_email_app">Pilih aplikasi email</string>
+    <string name="no_email_apps">Tidak ada aplikasi email yang terpasang</string>
+    <string name="send_feedback_email_description">Kirim umpan balik lewat email</string>
+    <string name="no_lists_created_yet">Belum ada daftar dibuat.</string>
+    <string name="share_list_title">Bagikan daftar</string>
+    <string name="cancel">Batal</string>
+    <string name="no_lists_to_share">Tidak ada daftar untuk dibagikan</string>
+    <string name="list_not_found">Daftar tidak ditemukan</string>
+    <string name="list_name_empty">Nama tidak boleh kosong</string>
+    <string name="list_name_duplicate">Nama ini sudah digunakan</string>
+    <string name="creating_list">Membuat…</string>
+    <string name="saving_changes">Menyimpan…</string>
+    <string name="share_error">Gagal membagikan daftar</string>
+
+</resources>

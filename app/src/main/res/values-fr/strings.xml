@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Shoplist</string>
+    <string name="back">Retour</string>
+    <string name="total">Total : %1$.2f%2$s</string>
+    <string name="confirm_purchase">Finaliser l\'achat</string>
+    <string name="create_list">Créer une liste</string>
+    <string name="list_name">Nom de la liste</string>
+    <string name="product">Produit</string>
+    <string name="quantity">Quantité</string>
+    <string name="price">Prix</string>
+    <string name="add_product">Ajouter un produit</string>
+    <string name="products">Produits :</string>
+    <string name="delete">Supprimer</string>
+    <string name="date">Date : %s</string>
+    <string name="desc_buy">Faire un achat</string>
+    <string name="desc_lists">Voir les listes</string>
+    <string name="desc_instructions">Instructions</string>
+    <string name="desc_history">Historique</string>
+    <string name="desc_network">Réseau</string>
+    <string name="save_changes">Enregistrer les modifications</string>
+    <string name="new_list_name">Nouveau nom de la liste</string>
+    <string name="share">Partager</string>
+    <string name="delete_list">Supprimer la liste</string>
+    <string name="create_new_list">Créer une nouvelle liste</string>
+    <string name="edit">Modifier</string>
+    <string name="instruction_purchase">
+        Sélectionnez une liste et commencez l\'achat. Vous pouvez modifier le prix ou la quantité en cas de changements.
+        Si vous cochez la case, un enregistrement de l\'achat sera sauvegardé.
+        De plus, les produits marqués seront positionnés en premier.
+    </string>
+    <string name="instruction_lists">
+        Ici, vous pouvez voir toutes les listes créées. Vous avez la possibilité de créer de nouvelles listes, modifier ou supprimer celles existantes.
+        Le prix est optionnel.
+    </string>
+    <string name="instruction_registered_lists">
+        Ici, vous pouvez trouver les listes créées à partir de la case de sélection d\'achat, avec toutes les données nécessaires,
+        comme les produits, la date et le prix total.
+    </string>
+    <string name="instruction_send_list">
+        Si nous ne pouvons pas effectuer l\'achat et avons besoin d\'aide, nous pouvons envoyer une liste spécifique depuis ici.
+    </string>
+    <string name="instruction_default_quantity">
+        * Si vous ne saisissez pas de quantité, elle sera définie par défaut à 1.
+    </string>
+    <string name="image_background_description">Image de fond</string>
+    <string name="instruction_feedback">
+        Aimez-vous l\'application mais pensez qu\'elle peut être améliorée ?&#10;Votre avis est très précieux. Vous pouvez m\'envoyer vos commentaires en appuyant sur l\'icône de courrier ci-dessous.
+    </string>
+    <string name="choose_email_app">Choisissez une application mail</string>
+    <string name="no_email_apps">Aucune application mail installée</string>
+    <string name="send_feedback_email_description">Envoyer un retour par email</string>
+    <string name="no_lists_created_yet">Aucune liste créée pour l\'instant.</string>
+    <string name="share_list_title">Partager la liste</string>
+    <string name="cancel">Annuler</string>
+    <string name="no_lists_to_share">Aucune liste à partager</string>
+    <string name="list_not_found">Liste introuvable</string>
+    <string name="list_name_empty">Le nom ne peut pas être vide</string>
+    <string name="list_name_duplicate">Ce nom est déjà utilisé</string>
+    <string name="creating_list">Création…</string>
+    <string name="saving_changes">Enregistrement…</string>
+    <string name="share_error">Impossible de partager la liste</string>
+
+</resources>

@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">শপলিস্ট</string>
+    <string name="back">ফিরে যাও</string>
+    <string name="total">মোট: %1$.2f%2$s</string>
+    <string name="confirm_purchase">ক্রয় সম্পন্ন করুন</string>
+    <string name="create_list">তালিকা তৈরি করুন</string>
+    <string name="list_name">তালিকার নাম</string>
+    <string name="product">পণ্য</string>
+    <string name="quantity">পরিমাণ</string>
+    <string name="price">মূল্য</string>
+    <string name="add_product">পণ্য যোগ করুন</string>
+    <string name="products">পণ্য:</string>
+    <string name="delete">মুছুন</string>
+    <string name="date">তারিখ: %s</string>
+    <string name="desc_buy">ক্রয় করুন</string>
+    <string name="desc_lists">তালিকা দেখুন</string>
+    <string name="desc_instructions">নির্দেশনা</string>
+    <string name="desc_history">ইতিহাস</string>
+    <string name="desc_network">নেটওয়ার্ক</string>
+    <string name="save_changes">পরিবর্তন সংরক্ষণ করুন</string>
+    <string name="new_list_name">নতুন তালিকার নাম</string>
+    <string name="share">শেয়ার করুন</string>
+    <string name="delete_list">তালিকা মুছুন</string>
+    <string name="create_new_list">নতুন তালিকা তৈরি করুন</string>
+    <string name="edit">সম্পাদনা করুন</string>
+    <string name="instruction_purchase">
+        একটি তালিকা নির্বাচন করুন এবং ক্রয় শুরু করুন। যদি কোনো পরিবর্তন হয়, আপনি মূল্য বা পরিমাণ সংশোধন করতে পারেন।
+        যদি আপনি চেকবক্স চিহ্নিত করেন, ক্রয় শেষ হলে এর একটি রেকর্ড সংরক্ষিত হবে।
+        এছাড়াও, চিহ্নিত পণ্যগুলি প্রথম স্থানে থাকবে।
+    </string>
+    <string name="instruction_lists">
+        এখানে আপনি তৈরি করা সব তালিকা দেখতে পারেন। নতুন তালিকা তৈরি, সংশোধন বা মুছে ফেলার অপশন পাবেন।
+        মূল্য দেওয়া ঐচ্ছিক।
+    </string>
+    <string name="instruction_registered_lists">
+        এখানে আপনি ক্রয় চেকবক্স থেকে তৈরি তালিকা পাবেন, প্রয়োজনীয় সব তথ্য সহ,
+        যেমন পণ্য, তারিখ এবং মোট মূল্য।
+    </string>
+    <string name="instruction_send_list">
+        যদি আমরা ক্রয় করতে না পারি এবং সাহায্য প্রয়োজন হয়, এখান থেকে নির্দিষ্ট একটি তালিকা পাঠানো যাবে।
+    </string>
+    <string name="instruction_default_quantity">
+        * আপনি যদি পরিমাণ না দেন, তাহলে ডিফল্ট হিসেবে ১ ধরা হবে।
+    </string>
+    <string name="image_background_description">পটভূমির ছবি</string>
+    <string name="instruction_feedback">
+        আপনি কি অ্যাপটি পছন্দ করেছেন কিন্তু মনে করেন এটি উন্নত হতে পারে?&#10;আপনার মতামত অত্যন্ত গুরুত্বপূর্ণ। নিচের ইমেইল আইকনে ক্লিক করে আপনি আপনার প্রতিক্রিয়া পাঠাতে পারেন।
+    </string>
+    <string name="choose_email_app">একটি ইমেল অ্যাপ নির্বাচন করুন</string>
+    <string name="no_email_apps">কোন ইমেল অ্যাপ ইনস্টল করা নেই</string>
+    <string name="send_feedback_email_description">ইমেলের মাধ্যমে প্রতিক্রিয়া পাঠান</string>
+    <string name="no_lists_created_yet">এখনও কোনো তালিকা তৈরি করা হয়নি।</string>
+    <string name="share_list_title">তালিকা শেয়ার করুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="no_lists_to_share">শেয়ার করার জন্য কোনো তালিকা নেই</string>
+    <string name="list_not_found">তালিকা পাওয়া যায়নি</string>
+    <string name="list_name_empty">নাম খালি রাখা যাবে না</string>
+    <string name="list_name_duplicate">এই নামটি ইতিমধ্যে ব্যবহৃত হচ্ছে</string>
+    <string name="creating_list">তৈরি হচ্ছে…</string>
+    <string name="saving_changes">সংরক্ষণ হচ্ছে…</string>
+    <string name="share_error">তালিকা শেয়ার করা যায়নি</string>
+
+</resources>

@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">购物清单</string>
+    <string name="back">返回</string>
+    <string name="total">总计: %1$.2f%2$s</string>
+    <string name="confirm_purchase">完成购买</string>
+    <string name="create_list">创建列表</string>
+    <string name="list_name">列表名称</string>
+    <string name="product">产品</string>
+    <string name="quantity">数量</string>
+    <string name="price">价格</string>
+    <string name="add_product">添加产品</string>
+    <string name="products">产品:</string>
+    <string name="delete">删除</string>
+    <string name="date">日期: %s</string>
+    <string name="desc_buy">购买</string>
+    <string name="desc_lists">查看列表</string>
+    <string name="desc_instructions">指示</string>
+    <string name="desc_history">历史</string>
+    <string name="desc_network">网络</string>
+    <string name="save_changes">保存更改</string>
+    <string name="new_list_name">新列表名称</string>
+    <string name="share">分享</string>
+    <string name="delete_list">删除列表</string>
+    <string name="create_new_list">创建新列表</string>
+    <string name="edit">编辑</string>
+    <string name="instruction_purchase">
+        选择一个列表并开始购买。如果有变更，可以修改价格或数量。
+        如果勾选复选框，购买完成后将保存记录。
+        此外，已选产品将被置于首位。
+    </string>
+    <string name="instruction_lists">
+        这里可以查看所有已创建的列表。您可以创建新列表、修改或删除现有列表。
+        价格是可选项。
+    </string>
+    <string name="instruction_registered_lists">
+        这里可以找到通过购买选择框创建的列表，包含所有必要的信息，
+        如产品、日期和总价。
+    </string>
+    <string name="instruction_send_list">
+        如果无法完成购买且需要帮助，可以从这里发送特定列表。
+    </string>
+    <string name="instruction_default_quantity">
+        * 如果未输入数量，默认设置为1。
+    </string>
+    <string name="image_background_description">背景图片</string>
+    <string name="instruction_feedback">
+        您喜欢这个应用但觉得可以改进吗？&#10;您的意见非常宝贵。您可以通过点击下面的邮件图标发送反馈。
+    </string>
+    <string name="choose_email_app">选择一个电子邮件应用</string>
+    <string name="no_email_apps">未安装电子邮件应用</string>
+    <string name="send_feedback_email_description">通过电子邮件发送反馈</string>
+    <string name="no_lists_created_yet">暂无创建的清单。</string>
+    <string name="share_list_title">分享清单</string>
+    <string name="cancel">取消</string>
+    <string name="no_lists_to_share">没有可分享的清单</string>
+    <string name="list_not_found">未找到清单</string>
+    <string name="list_name_empty">名称不能为空</string>
+    <string name="list_name_duplicate">此名称已被使用</string>
+    <string name="creating_list">创建中…</string>
+    <string name="saving_changes">保存中…</string>
+    <string name="share_error">无法分享列表</string>
+
+</resources>

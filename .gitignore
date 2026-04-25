@@ -1,0 +1,67 @@
+# ============================================================================
+# Android / Gradle
+# ============================================================================
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# ============================================================================
+# Keystore / Signing — NUNCA subir al repositorio público
+# ============================================================================
+*.jks
+*.keystore
+*.p12
+*.pem
+# Nota: gradle.properties del proyecto SÍ se versiona (contiene config no sensible
+# como org.gradle.jvmargs). Las credenciales deben vivir en ~/.gradle/gradle.properties
+# (fuera del proyecto) — ver gradle.properties.template para las claves esperadas.
+
+# ============================================================================
+# IDE
+# ============================================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ============================================================================
+# OS
+# ============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================================
+# Build outputs
+# ============================================================================
+app/build/
+build/
+
+# ============================================================================
+# Caches Kotlin / Android Studio
+# ============================================================================
+.kotlin/
+
+# ============================================================================
+# Docs internas — por defecto ignorar todo `docs/` para evitar subir notas
+# con datos personales por accidente. Si hay documentación versionable
+# (CHANGELOG, ARCHITECTURE, etc.), añadir excepciones explícitas abajo.
+# ============================================================================
+docs/
+# !docs/CHANGELOG.md
+# !docs/ARCHITECTURE.md

@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Shoplist</string>
+    <string name="back">Zurück</string>
+    <string name="total">Gesamt: %1$.2f%2$s</string>
+    <string name="confirm_purchase">Kauf abschließen</string>
+    <string name="create_list">Liste erstellen</string>
+    <string name="list_name">Listenname</string>
+    <string name="product">Produkt</string>
+    <string name="quantity">Menge</string>
+    <string name="price">Preis</string>
+    <string name="add_product">Produkt hinzufügen</string>
+    <string name="products">Produkte:</string>
+    <string name="delete">Löschen</string>
+    <string name="date">Datum: %s</string>
+    <string name="desc_buy">Einkaufen</string>
+    <string name="desc_lists">Listen ansehen</string>
+    <string name="desc_instructions">Anleitungen</string>
+    <string name="desc_history">Verlauf</string>
+    <string name="desc_network">Netzwerk</string>
+    <string name="save_changes">Änderungen speichern</string>
+    <string name="new_list_name">Neuer Listenname</string>
+    <string name="share">Teilen</string>
+    <string name="delete_list">Liste löschen</string>
+    <string name="create_new_list">Neue Liste erstellen</string>
+    <string name="edit">Bearbeiten</string>
+    <string name="instruction_purchase">
+        Wähle eine Liste und beginne den Einkauf. Du kannst Preis oder Menge ändern, falls nötig.
+        Wenn du das Auswahlkästchen markierst, wird nach dem Kauf ein Protokoll gespeichert.
+        Außerdem werden markierte Produkte an erster Stelle angezeigt.
+    </string>
+    <string name="instruction_lists">
+        Hier kannst du alle erstellten Listen sehen. Du hast die Möglichkeit, neue Listen zu erstellen, bestehende zu bearbeiten oder zu löschen.
+        Der Preis ist optional.
+    </string>
+    <string name="instruction_registered_lists">
+        Hier findest du Listen, die anhand des Auswahlkästchens für Einkäufe erstellt wurden, mit allen notwendigen Daten,
+        wie Produkte, Datum und Gesamtpreis.
+    </string>
+    <string name="instruction_send_list">
+        Wenn wir den Einkauf nicht durchführen können und Hilfe benötigen, können wir hier eine bestimmte Liste senden.
+    </string>
+    <string name="instruction_default_quantity">
+        * Wenn du keine Menge angibst, wird standardmäßig 1 gesetzt.
+    </string>
+    <string name="image_background_description">Hintergrundbild</string>
+    <string name="instruction_feedback">
+        Gefällt dir die App, aber du denkst, sie kann verbessert werden?&#10;Dein Feedback ist sehr wertvoll. Du kannst mir deine Kommentare schicken, indem du auf das E-Mail-Symbol unten tippst.
+    </string>
+    <string name="choose_email_app">Wähle eine E-Mail-App</string>
+    <string name="no_email_apps">Keine E-Mail-Apps installiert</string>
+    <string name="send_feedback_email_description">Feedback per E-Mail senden</string>
+    <string name="no_lists_created_yet">Noch keine Listen erstellt.</string>
+    <string name="share_list_title">Liste teilen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="no_lists_to_share">Keine Listen zum Teilen</string>
+    <string name="list_not_found">Liste nicht gefunden</string>
+    <string name="list_name_empty">Der Name darf nicht leer sein</string>
+    <string name="list_name_duplicate">Dieser Name wird bereits verwendet</string>
+    <string name="creating_list">Erstellen…</string>
+    <string name="saving_changes">Speichern…</string>
+    <string name="share_error">Liste konnte nicht geteilt werden</string>
+
+</resources>

@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">شوبليست</string>
+    <string name="back">رجوع</string>
+    <string name="total">الإجمالي: %1$.2f%2$s</string>
+    <string name="confirm_purchase">إنهاء الشراء</string>
+    <string name="create_list">إنشاء قائمة</string>
+    <string name="list_name">اسم القائمة</string>
+    <string name="product">منتج</string>
+    <string name="quantity">الكمية</string>
+    <string name="price">السعر</string>
+    <string name="add_product">إضافة منتج</string>
+    <string name="products">المنتجات:</string>
+    <string name="delete">حذف</string>
+    <string name="date">التاريخ: %s</string>
+    <string name="desc_buy">إجراء الشراء</string>
+    <string name="desc_lists">عرض القوائم</string>
+    <string name="desc_instructions">تعليمات</string>
+    <string name="desc_history">السجل</string>
+    <string name="desc_network">الشبكة</string>
+    <string name="save_changes">حفظ التغييرات</string>
+    <string name="new_list_name">اسم القائمة الجديد</string>
+    <string name="share">مشاركة</string>
+    <string name="delete_list">حذف القائمة</string>
+    <string name="create_new_list">إنشاء قائمة جديدة</string>
+    <string name="edit">تعديل</string>
+    <string name="instruction_purchase">
+        اختر قائمة وابدأ الشراء. يمكنك تعديل السعر أو الكمية إذا حدثت تغييرات.
+        إذا قمت بتحديد مربع الاختيار، سيتم حفظ سجل عند إتمام الشراء.
+        بالإضافة إلى ذلك، سيتم وضع المنتجات المحددة في المقدمة.
+    </string>
+    <string name="instruction_lists">
+        هنا يمكنك رؤية جميع القوائم التي تم إنشاؤها. لديك خيار إنشاء قوائم جديدة أو تعديل أو حذف القوائم الموجودة.
+        السعر اختياري.
+    </string>
+    <string name="instruction_registered_lists">
+        هنا يمكنك العثور على القوائم التي تم إنشاؤها من مربع تحديد الشراء، مع جميع البيانات اللازمة،
+        مثل المنتجات، التاريخ، والإجمالي.
+    </string>
+    <string name="instruction_send_list">
+        إذا لم نتمكن من إجراء الشراء ونحتاج إلى مساعدة، يمكننا إرسال قائمة محددة من هنا.
+    </string>
+    <string name="instruction_default_quantity">
+        * إذا لم تدخل كمية، فسيتم تعيينها على 1 بشكل افتراضي.
+    </string>
+    <string name="image_background_description">صورة الخلفية</string>
+    <string name="instruction_feedback">
+        هل تعجبك التطبيق ولكن تعتقد أنه يمكن أن يتحسن؟&#10;رأيك ثمين جدًا. يمكنك إرسال تعليقاتك بالنقر على أيقونة البريد أدناه.
+    </string>
+    <string name="choose_email_app">اختر تطبيق بريد إلكتروني</string>
+    <string name="no_email_apps">لا توجد تطبيقات بريد إلكتروني مثبتة</string>
+    <string name="send_feedback_email_description">أرسل الملاحظات عبر البريد الإلكتروني</string>
+    <string name="no_lists_created_yet">لم يتم إنشاء قوائم بعد.</string>
+    <string name="share_list_title">مشاركة القائمة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="no_lists_to_share">لا توجد قوائم للمشاركة</string>
+    <string name="list_not_found">القائمة غير موجودة</string>
+    <string name="list_name_empty">لا يمكن أن يكون الاسم فارغًا</string>
+    <string name="list_name_duplicate">هذا الاسم مستخدم بالفعل</string>
+    <string name="creating_list">جارٍ الإنشاء…</string>
+    <string name="saving_changes">جارٍ الحفظ…</string>
+    <string name="share_error">تعذر مشاركة القائمة</string>
+
+</resources>

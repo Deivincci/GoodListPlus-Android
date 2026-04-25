@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Shoplist</string>
+    <string name="back">Назад</string>
+    <string name="total">Итого: %1$.2f%2$s</string>
+    <string name="confirm_purchase">Завершить покупку</string>
+    <string name="create_list">Создать список</string>
+    <string name="list_name">Название списка</string>
+    <string name="product">Товар</string>
+    <string name="quantity">Количество</string>
+    <string name="price">Цена</string>
+    <string name="add_product">Добавить товар</string>
+    <string name="products">Товары:</string>
+    <string name="delete">Удалить</string>
+    <string name="date">Дата: %s</string>
+    <string name="desc_buy">Совершить покупку</string>
+    <string name="desc_lists">Посмотреть списки</string>
+    <string name="desc_instructions">Инструкции</string>
+    <string name="desc_history">История</string>
+    <string name="desc_network">Сеть</string>
+    <string name="save_changes">Сохранить изменения</string>
+    <string name="new_list_name">Новое название списка</string>
+    <string name="share">Поделиться</string>
+    <string name="delete_list">Удалить список</string>
+    <string name="create_new_list">Создать новый список</string>
+    <string name="edit">Редактировать</string>
+    <string name="instruction_purchase">
+        Выберите список и начните покупку. Вы можете изменить цену или количество, если произошли изменения.
+        Если вы отметите поле выбора, после завершения покупки будет сохранена запись.
+        Кроме того, отмеченные товары будут размещены в начале списка.
+    </string>
+    <string name="instruction_lists">
+        Здесь вы можете увидеть все созданные списки. Вы можете создавать новые списки, изменять или удалять существующие.
+        Цена необязательна.
+    </string>
+    <string name="instruction_registered_lists">
+        Здесь вы можете найти списки, созданные из поля выбора покупки, со всеми необходимыми данными,
+        такими как товары, дата и общая цена.
+    </string>
+    <string name="instruction_send_list">
+        Если мы не можем совершить покупку и нам нужна помощь, отсюда можно отправить конкретный список.
+    </string>
+    <string name="instruction_default_quantity">
+        * Если вы не введете количество, оно будет установлено в 1 по умолчанию.
+    </string>
+    <string name="image_background_description">Фоновое изображение</string>
+    <string name="instruction_feedback">
+        Вам нравится приложение, но вы думаете, что его можно улучшить?&#10;Ваше мнение очень важно. Вы можете отправить свои комментарии, нажав на иконку почты ниже.
+    </string>
+    <string name="choose_email_app">Выберите приложение для почты</string>
+    <string name="no_email_apps">Нет установленных почтовых приложений</string>
+    <string name="send_feedback_email_description">Отправить отзыв по электронной почте</string>
+    <string name="no_lists_created_yet">Пока не создано ни одного списка.</string>
+    <string name="share_list_title">Поделиться списком</string>
+    <string name="cancel">Отмена</string>
+    <string name="no_lists_to_share">Нет списков для отправки</string>
+    <string name="list_not_found">Список не найден</string>
+    <string name="list_name_empty">Название не может быть пустым</string>
+    <string name="list_name_duplicate">Это название уже используется</string>
+    <string name="creating_list">Создание…</string>
+    <string name="saving_changes">Сохранение…</string>
+    <string name="share_error">Не удалось поделиться списком</string>
+
+</resources>

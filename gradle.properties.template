@@ -1,0 +1,31 @@
+# ============================================================================
+# Plantilla de credenciales de firma — GoodListPlus
+# ============================================================================
+#
+# Este archivo se commitea al repositorio como REFERENCIA.
+# NO pongas aquí tus valores reales.
+#
+# Para firmar el release en tu máquina:
+#   1. Copia el contenido de este archivo a: ~/.gradle/gradle.properties
+#      (en Windows: %USERPROFILE%\.gradle\gradle.properties)
+#   2. Rellena cada clave con tu valor real.
+#   3. Deja el keystore (.jks) FUERA del árbol del proyecto
+#      (recomendado: %USERPROFILE%\.android\keystores\).
+#
+# Alternativa: exportar estas variables como variables de entorno del sistema.
+# Gradle las leerá con System.getenv() con la misma precedencia.
+# ============================================================================
+
+# Ruta absoluta al archivo .jks (fuera del proyecto)
+# Ejemplo Windows: C:\\Users\\<your-user>\\.android\\keystores\\release.jks
+# Ejemplo Linux/Mac: /home/<your-user>/.android/keystores/release.jks
+MY_KEYSTORE_PATH=
+
+# Contraseña del keystore
+MY_KEYSTORE_PASSWORD=
+
+# Alias de la clave dentro del keystore
+MY_KEY_ALIAS=
+
+# Contraseña de la clave
+MY_KEY_PASSWORD=
