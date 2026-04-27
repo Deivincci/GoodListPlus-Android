@@ -35,6 +35,7 @@ object LocalStorage {
         return try {
             val type = object : TypeToken<List<ShoppingList>>() {}.type
             Gson().fromJson<List<ShoppingList>>(json, type)
+                .filterNotNull() // Gson puede meter nulls aunque la firma Kotlin sea no-null (datos legacy v1.x)
                 .distinctBy { it.id } // asegura que no haya duplicados por ID
         } catch (e: Exception) {
             Log.e(TAG, "Error al cargar listas", e)
@@ -58,7 +59,9 @@ object LocalStorage {
         val json = prefs.getString(KEY_HISTORY, null) ?: return emptyList()
         return try {
             val type = object : TypeToken<List<HistoryEntry>>() {}.type
-            Gson().fromJson(json, type)
+            Gson().fromJson<List<HistoryEntry?>>(json, type)
+                .filterNotNull()
+                .filter { (it.list as Any?) != null } // Gson puede dejar list=null por reflection saltándose el contrato Kotlin (datos legacy v1.x)
         } catch (e: Exception) {
             Log.e(TAG, "Error al cargar historial", e)
             emptyList()

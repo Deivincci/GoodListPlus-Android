@@ -1,19 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?><!--
-   Sample data extraction rules file; uncomment and customize as necessary.
-   See https://developer.android.com/about/versions/12/backup-restore#xml-changes
-   for details.
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Reglas de extracción (API 31+): cubre cloud-backup y device-transfer.
+    Mismo motivo que backup_rules.xml: evitar restaurar SharedPreferences
+    de v1.x con schema incompatible. Path sin extensión .xml.
 -->
 <data-extraction-rules>
     <cloud-backup>
-        <!-- TODO: Use <include> and <exclude> to control what is backed up.
-        <include .../>
-        <exclude .../>
-        -->
+        <exclude domain="sharedpref" path="shoplist_prefs"/>
+        <exclude domain="sharedpref" path="shoplist"/>
     </cloud-backup>
-    <!--
     <device-transfer>
-        <include .../>
-        <exclude .../>
+        <exclude domain="sharedpref" path="shoplist_prefs"/>
+        <exclude domain="sharedpref" path="shoplist"/>
     </device-transfer>
-    -->
 </data-extraction-rules>
