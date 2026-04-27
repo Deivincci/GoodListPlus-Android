@@ -99,7 +99,7 @@ fun InstructionsDialog(onDismiss: () -> Unit) {
                             .size(48.dp)
                             .clickable {
                                 val intent = Intent(Intent.ACTION_SENDTO).apply {
-                                    data = "mailto:david.system80@gmail.com".toUri()
+                                    data = "mailto:deivis696980@gmail.com".toUri()
                                 }
                                 try {
                                     context.startActivity(
