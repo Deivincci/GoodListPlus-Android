@@ -43,7 +43,8 @@ fun HistoryScreen(navController: NavHostController) {
     val context = LocalContext.current
     var history by remember { mutableStateOf(LocalStorage.loadHistory(context)) }
     var selectedEntry by remember { mutableStateOf<HistoryEntry?>(null) }
-    val currencySymbol = Currency.getInstance(Locale.getDefault()).symbol
+    // Vía util/CurrencyFormat: Currency.getInstance lanza excepción con locales sin país.
+    val currencySymbol = com.esco60.goodlistplus.util.currencySymbol()
 
     fun formatDate(timestamp: Long): String {
         val sdf = SimpleDateFormat("dd/MM/yyyy HH:mm", Locale.getDefault())

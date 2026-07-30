@@ -34,6 +34,7 @@ import androidx.navigation.NavHostController
 import com.esco60.goodlistplus.LocalStorage
 import com.esco60.goodlistplus.R
 import com.esco60.goodlistplus.ShoppingList
+import com.esco60.goodlistplus.sanitizedOrNull
 import com.esco60.goodlistplus.components.ShareListModal
 import com.esco60.goodlistplus.components.TopBarActionButton
 import com.google.gson.Gson
@@ -68,11 +69,23 @@ fun NetworkScreen(
             try {
                 context.contentResolver.openInputStream(uri)?.use { inputStream ->
                     val reader = InputStreamReader(inputStream)
-                    val list: ShoppingList = Gson().fromJson(reader, ShoppingList::class.java)
-                    val listWithId = list.copy(id = LocalStorage.generateNewId(context))
-                    LocalStorage.saveList(context, listWithId)
-                    LocalStorage.addImportedListId(context, listWithId.id)
-                    refreshLists()
+                    // sanitizedOrNull filtra el caso en que el JSON es válido pero le
+                    // faltan campos: Gson deja null dentro de propiedades no nulas y el
+                    // fallo aparecía después, al pintar la lista en pantalla.
+                    val list = Gson().fromJson(reader, ShoppingList::class.java)
+                        ?.sanitizedOrNull()
+                    if (list == null) {
+                        Toast.makeText(
+                            context,
+                            context.getString(R.string.share_error),
+                            Toast.LENGTH_SHORT
+                        ).show()
+                    } else {
+                        val listWithId = list.copy(id = LocalStorage.generateNewId(context))
+                        LocalStorage.saveList(context, listWithId)
+                        LocalStorage.addImportedListId(context, listWithId.id)
+                        refreshLists()
+                    }
                 }
             } catch (e: Exception) {
                 Log.e("NetworkScreen", "Error importando lista", e)

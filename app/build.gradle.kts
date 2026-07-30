@@ -30,20 +30,23 @@ val hasReleaseSigning: Boolean = !keystorePath.isNullOrBlank() &&
 
 android {
     namespace = "com.esco60.goodlistplus"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.esco60.goodlistplus"
         minSdk = 26
-        //noinspection OldTargetApi
-        targetSdk = 35
-        // versionCode 9 = v2.0.0 (publicado en Play Store).
-        // versionCode 10 queda preparado para v2.0.1 — Play Console requiere
-        // que cada upload tenga un versionCode estrictamente mayor al anterior.
+        // Android 16. Google Play exige API 36 para publicar actualizaciones
+        // a partir del 31-08-2026 (prórroga solicitable hasta el 01-11-2026).
+        targetSdk = 36
+        // versionCode 9  = v2.0.0 (publicado en Play Store).
+        // versionCode 10 = v2.0.1 (publicado en Play Store).
+        // versionCode 11 = v2.0.2 — subida a targetSdk 36.
+        // Play Console requiere que cada upload tenga un versionCode
+        // estrictamente mayor al anterior.
         // Si la próxima iteración añade features significativas (no solo bug
         // fixes), cambiar versionName a "2.1.0" antes de publicar.
-        versionCode = 10
-        versionName = "2.0.1"
+        versionCode = 11
+        versionName = "2.0.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

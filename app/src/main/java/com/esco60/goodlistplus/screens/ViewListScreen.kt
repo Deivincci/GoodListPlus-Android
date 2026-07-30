@@ -173,10 +173,14 @@ fun ViewListScreen(navController: NavHostController) {
                                         // Borrar: IconButton 48dp con Icon 24dp
                                         IconButton(
                                             onClick = {
-                                                val updated = lists.value.toMutableList()
-                                                updated.remove(list)
-                                                LocalStorage.saveLists(context, updated)
-                                                lists.value = updated
+                                                // Se borra por id con deleteList, que lee el
+                                                // conjunto completo. Antes se reescribía
+                                                // `lists.value`, que viene filtrado sin las
+                                                // listas importadas (ver línea 51): cada
+                                                // borrado se llevaba por delante todas las
+                                                // listas recibidas de otras personas.
+                                                LocalStorage.deleteList(context, list.id)
+                                                lists.value = lists.value.filterNot { it.id == list.id }
                                             },
                                             modifier = Modifier.size(48.dp)
                                         ) {
@@ -254,7 +258,9 @@ fun ViewListScreen(navController: NavHostController) {
 
                         Spacer(modifier = Modifier.height(8.dp))
 
-                        val currencySymbol = Currency.getInstance(Locale.getDefault()).symbol
+                        // Vía util/CurrencyFormat: Currency.getInstance lanza excepción
+                        // con locales sin país.
+                        val currencySymbol = com.esco60.goodlistplus.util.currencySymbol()
                         Text(
                             text = stringResource(id = R.string.total, total, currencySymbol),
                             fontWeight = FontWeight.Bold,

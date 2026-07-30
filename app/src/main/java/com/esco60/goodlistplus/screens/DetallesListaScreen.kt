@@ -69,7 +69,8 @@ fun DetallesListaScreen(navController: NavHostController, backStackEntry: NavBac
         }
 
         val list = shoppingList.value!!
-        val currencySymbol = Currency.getInstance(Locale.getDefault()).symbol
+        // Vía util/CurrencyFormat: Currency.getInstance lanza excepción con locales sin país.
+        val currencySymbol = com.esco60.goodlistplus.util.currencySymbol()
         val total = list.items.entries.sumOf { it.value.first * it.value.second }
 
         Column(

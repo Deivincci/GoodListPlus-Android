@@ -76,18 +76,28 @@ object LocalStorage {
      * (HistoryEntry.list.id == 5 sigue apuntando a la lista "antigua" ya borrada).
      * Con timestamp avanzando monotónicamente, un id nunca se reutiliza.
      *
-     * El truncamiento a Int con `.toInt()` se queda con los 32 bits bajos del long. Como
-     * cada bit bajo del timestamp en ms cambia cada ~2ms, es extremadamente improbable que
-     * dos creaciones en la misma sesión colisionen, pero el bucle de guarda lo garantiza.
+     * El truncamiento se hace con `and 0x7FFF_FFFF`, NO con `.toInt()`.
+     *
+     * Motivo: `.toInt()` conserva los 32 bits bajos INCLUIDO el bit de signo, así que
+     * durante ~24,86 días de cada 49,71 el resultado es negativo (p.ej. -1.283.271.036
+     * el 30/07/2026). Con un valor negativo, el bucle de guarda de abajo tenía que
+     * contar de uno en uno hasta 1 — más de mil millones de iteraciones en el hilo
+     * principal, lo que congelaba la app y provocaba un ANR al crear o importar una
+     * lista. Enmascarar el bit 31 deja el valor siempre en [0, 2^31-1].
+     *
+     * El bucle se mantiene solo para su propósito original: resolver una colisión
+     * puntual con un id ya existente, que ahora sí son unas pocas iteraciones.
      *
      * TODO Fase 3: migrar id a String (UUID) para eliminar este riesgo por diseño.
      */
     fun generateNewId(context: Context): Int {
         val existingIds = loadLists(context).map { it.id }.toSet() +
                 loadHistory(context).map { it.list.id }.toSet()
-        var candidate = System.currentTimeMillis().toInt()
-        while (candidate <= 0 || existingIds.contains(candidate)) {
+        var candidate = (System.currentTimeMillis() and 0x7FFF_FFFFL).toInt()
+        if (candidate <= 0) candidate = 1
+        while (existingIds.contains(candidate)) {
             candidate++
+            if (candidate <= 0) candidate = 1 // desbordamiento: vuelve a empezar
         }
         return candidate
     }
